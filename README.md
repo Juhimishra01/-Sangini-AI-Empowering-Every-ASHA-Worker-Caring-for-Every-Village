@@ -139,9 +139,9 @@ VITE_GEMINI_API_KEY=your_gemini_api_key
 | Member | Role |
 |--------|------|
 | **Juhi Mishra** | Team Lead — Architecture, AI Integration, Firebase, Deployment, Analytics |
-| Teammate 2 | Frontend Development |
-| Teammate 3 | Machine Learning |
-| Teammate 4 | Analytics & Data |
+| **vipasha** | Frontend Development |
+| **Deepti** | Machine Learning |
+| **Gunjan** | Analytics & Data |
 
 ---
 
